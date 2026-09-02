@@ -1,0 +1,30 @@
+# Android Studio / IntelliJ
+*.iml
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Gradle
+.gradle
+/build
+**/build
+
+# Local machine configuration
+/local.properties
+
+# Android
+/captures
+.externalNativeBuild
+.cxx
+
+# macOS
+.DS_Store
+
+# Signing / secrets
+*.jks
+*.keystore
+keystore.properties
+secrets.properties
