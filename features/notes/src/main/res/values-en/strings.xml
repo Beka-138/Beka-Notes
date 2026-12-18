@@ -1,0 +1,15 @@
+<resources>
+    <string name="notes_title">Notes</string>
+    <string name="notes_today">Today</string>
+    <string name="notes_yesterday">Yesterday</string>
+    <string name="notes_last_week">Previous 7 days</string>
+    <string name="notes_earlier">Earlier</string>
+    <string name="notes_empty">No notes yet</string>
+    <string name="notes_empty_search">No results</string>
+    <string name="notes_new">New note</string>
+    <string name="notes_checklist">New checklist</string>
+    <string name="notes_search">Search</string>
+    <string name="notes_clear">Clear search</string>
+    <string name="notes_progress">%1$d of %2$d</string>
+    <string name="notes_settings">Settings</string>
+</resources>

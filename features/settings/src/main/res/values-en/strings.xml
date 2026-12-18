@@ -1,0 +1,13 @@
+<resources>
+    <string name="settings_title">Settings</string>
+    <string name="settings_back">Back to notes</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_font">Font</string>
+    <string name="settings_font_system">System</string>
+    <string name="settings_version">Beka Notes %1$s · build %2$d</string>
+    <string name="settings_credits">Built one “just one more thing” at a time.</string>
+</resources>

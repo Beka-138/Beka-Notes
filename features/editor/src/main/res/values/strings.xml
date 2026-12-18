@@ -1,0 +1,15 @@
+<resources>
+    <string name="editor_back">К заметкам</string>
+    <string name="editor_done">Готово</string>
+    <string name="editor_undo">Отменить</string>
+    <string name="editor_redo">Повторить</string>
+    <string name="editor_bold">Жирный</string>
+    <string name="editor_italic">Курсив</string>
+    <string name="editor_heading">Подзаголовок</string>
+    <string name="editor_checklist">Чек-лист</string>
+    <string name="editor_title">Заголовок</string>
+    <string name="editor_text">Текст</string>
+    <string name="editor_task">Пункт списка</string>
+    <string name="editor_check">Отметить «%1$s»</string>
+    <string name="editor_progress">%1$d из %2$d</string>
+</resources>

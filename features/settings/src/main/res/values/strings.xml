@@ -1,0 +1,18 @@
+<resources>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_back">К заметкам</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_language_ru" translatable="false">Русский</string>
+    <string name="settings_language_en" translatable="false">English</string>
+    <string name="settings_theme">Тема</string>
+    <string name="settings_theme_system">Системная</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Тёмная</string>
+    <string name="settings_font">Шрифт</string>
+    <string name="settings_font_system">Системный</string>
+    <string name="settings_font_manrope" translatable="false">Manrope</string>
+    <string name="settings_font_noto_serif" translatable="false">Noto Serif</string>
+    <string name="settings_font_roboto_mono" translatable="false">Roboto Mono</string>
+    <string name="settings_version">Beka Notes %1$s · сборка %2$d</string>
+    <string name="settings_credits">Собрано из «а ещё сделай…»</string>
+</resources>

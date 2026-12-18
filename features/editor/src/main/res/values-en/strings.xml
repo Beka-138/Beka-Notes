@@ -1,0 +1,15 @@
+<resources>
+    <string name="editor_back">Back to notes</string>
+    <string name="editor_done">Done</string>
+    <string name="editor_undo">Undo</string>
+    <string name="editor_redo">Redo</string>
+    <string name="editor_bold">Bold</string>
+    <string name="editor_italic">Italic</string>
+    <string name="editor_heading">Heading</string>
+    <string name="editor_checklist">Checklist</string>
+    <string name="editor_title">Title</string>
+    <string name="editor_text">Text</string>
+    <string name="editor_task">List item</string>
+    <string name="editor_check">Check “%1$s”</string>
+    <string name="editor_progress">%1$d of %2$d</string>
+</resources>

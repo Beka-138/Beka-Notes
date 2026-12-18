@@ -1,30 +1,36 @@
 # Android Studio / IntelliJ
+.idea/
 *.iml
-.idea/caches
-.idea/libraries
-.idea/modules.xml
-.idea/workspace.xml
-.idea/navEditor.xml
-.idea/assetWizardSettings.xml
+*.ipr
+*.iws
+.navigation/
+captures/
+.kotlin/
 
-# Gradle
-.gradle
-/build
-**/build
+# Gradle and generated build output, including the convention build
+.gradle/
+build/
+out/
+local.properties
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.apks
+*.hprof
+*.log
 
-# Local machine configuration
-/local.properties
-
-# Android
-/captures
-.externalNativeBuild
-.cxx
-
-# macOS
-.DS_Store
-
-# Signing / secrets
+# Local signing and credentials
 *.jks
 *.keystore
+*.p12
 keystore.properties
+signing.properties
 secrets.properties
+.env
+.env.*
+!.env.example
+
+# Operating system metadata
+.DS_Store
+Thumbs.db

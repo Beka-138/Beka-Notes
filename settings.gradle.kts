@@ -1,4 +1,5 @@
 pluginManagement {
+    includeBuild("build-logic")
     repositories {
         google {
             content {
@@ -22,5 +23,9 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Beka Notes"
-include(":app")
+rootProject.name = "BekaNotes"
+enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
+
+include(":app", ":design-system")
+include(":core:tea", ":core:domain", ":core:data", ":core:presentation")
+include(":features:notes", ":features:editor", ":features:settings")
